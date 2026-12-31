@@ -1,0 +1,1 @@
+Extrae toda la carpeta y abre index.html. El video debe permanecer junto al archivo HTML. Para compartir un enlace, publica la carpeta completa en un servicio de alojamiento web.
